@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 9,
-  "latestVersionName": "1.6.2",
+  "latestVersionCode": 10,
+  "latestVersionName": "1.6.3",
   "downloadUrl": "https://stikwave.github.io/StikWave-android.apk",
-  "releaseNotes": "Nuevos íconos Tabler Outline súper limpios y Modo Doblaje al grabar voz con cuenta regresiva 3, 2, 1 y reproducción silenciosa del video."
+  "releaseNotes": "Botón renombrado a Reproducir y respuesta instantánea del zoom y paneo en el mismo fotograma."
 }
