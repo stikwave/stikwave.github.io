@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "1.6.0",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.6.1",
   "downloadUrl": "https://stikwave.github.io/StikWave-android.apk",
-  "releaseNotes": "Botón Agregar del selector siempre visible, encuadre 1:1 fluido de borde a borde, zoom en tiempo real, recepción directa de audios de WhatsApp y nuevas reglas Pro."
+  "releaseNotes": "Ahora puedes mover libremente videos verticales y horizontales dentro del cuadro 1:1 incluso sin hacer zoom (1.0×)."
 }
