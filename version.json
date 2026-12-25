@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.4.0",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.5.0",
   "downloadUrl": "https://stikwave.github.io/StikWave-android.apk",
-  "releaseNotes": "Prueba Pro gratis de 3 días, galería rápida nativa con carpetas y scroll rápido, y reglas flexibles."
+  "releaseNotes": "Reproducción instantánea a 60 fps sin esperas ni tirones, línea de tiempo siempre visible con zoom 1×/2×/4×/8× y exportación hasta 5× más rápida."
 }
