@@ -1,0 +1,11 @@
+{
+  "trialDays": 3,
+  "freeMaxPacks": 2,
+  "proBatchExport": true,
+  "proSpeedControl": true,
+  "proCompressorAndBoost": true,
+  "proCustomAudioAndVoice": true,
+  "proAutoSplit": false,
+  "proMemeCaption": false,
+  "showAdsDuringTrial": false
+}
