@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 11,
-  "latestVersionName": "1.6.4",
+  "latestVersionCode": 12,
+  "latestVersionName": "1.6.5",
   "downloadUrl": "https://stikwave.github.io/StikWave-android.apk",
-  "releaseNotes": "Sliders de Volumen, Compresor y Zoom sin reseteos, más 8 estilos visuales, posición (Arriba/Centro/Abajo) y tamaño (P/M/G) para texto meme."
+  "releaseNotes": "Edición lista para tiendas (Samsung Galaxy Store, Xiaomi GetApps y Uptodown): sin anuncios de prueba, mensajes Pro más claros y todas las mejoras de texto meme y sliders de la v1.6.4."
 }
