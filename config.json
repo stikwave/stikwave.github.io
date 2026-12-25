@@ -8,6 +8,8 @@
   "proAutoSplit": false,
   "proMemeCaption": false,
   "showAdsDuringTrial": false,
+  "freeMaxStickerSeconds": 5,
+  "proVolumeControl": true,
   "companionDownloader": {
     "enabled": false,
     "appName": "",

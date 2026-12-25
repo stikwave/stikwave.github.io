@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.5.0",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.6.0",
   "downloadUrl": "https://stikwave.github.io/StikWave-android.apk",
-  "releaseNotes": "Reproducción instantánea a 60 fps sin esperas ni tirones, línea de tiempo siempre visible con zoom 1×/2×/4×/8× y exportación hasta 5× más rápida."
+  "releaseNotes": "Botón Agregar del selector siempre visible, encuadre 1:1 fluido de borde a borde, zoom en tiempo real, recepción directa de audios de WhatsApp y nuevas reglas Pro."
 }
