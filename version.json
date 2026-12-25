@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 10,
-  "latestVersionName": "1.6.3",
+  "latestVersionCode": 11,
+  "latestVersionName": "1.6.4",
   "downloadUrl": "https://stikwave.github.io/StikWave-android.apk",
-  "releaseNotes": "Botón renombrado a Reproducir y respuesta instantánea del zoom y paneo en el mismo fotograma."
+  "releaseNotes": "Sliders de Volumen, Compresor y Zoom sin reseteos, más 8 estilos visuales, posición (Arriba/Centro/Abajo) y tamaño (P/M/G) para texto meme."
 }
