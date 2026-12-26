@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 31,
-  "latestVersionName": "1.9.6",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.6/StikWave-v1.9.6.apk",
-  "releaseNotes": "Subtítulos automáticos y karaoke ahora permanecen sincronizados con exactitud aunque recortes, dividas, auto-dividas, desplaces ±0.1 s o cambies la velocidad del video. Además, guía y sitio actualizados con el nuevo pantallazo de 16 estilos reales, 10 tipografías y color independiente.",
+  "latestVersionCode": 32,
+  "latestVersionName": "1.9.7",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.7/StikWave-v1.9.7.apk",
+  "releaseNotes": "Nuevo actualizador interno de 1 toque para instalaciones directas: descarga automática en segundo plano (Wi-Fi o datos), verificación de firma oficial SHA-256 e instalación directa sin salir de StikWave.",
   "storeUrls": {
     "play": "",
     "samsung": "",
