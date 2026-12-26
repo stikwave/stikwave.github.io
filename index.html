@@ -126,22 +126,30 @@
       font-weight: 600;
     }
     .shots-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 10px;
+      scrollbar-color: var(--teal) var(--surface);
+      scrollbar-width: thin;
     }
     .shot-card {
+      flex: 0 0 220px;
+      scroll-snap-align: start;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 10px;
+      border-radius: 16px;
+      padding: 8px;
       overflow: hidden;
     }
     .shot-card img {
       width: 100%;
-      height: auto;
+      height: 360px;
+      object-fit: cover;
       display: block;
-      border-radius: 12px;
+      border-radius: 10px;
       border: 1px solid var(--border);
     }
     .section { margin-top: 28px; }
