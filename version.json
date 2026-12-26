@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 25,
-  "latestVersionName": "1.9.0",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.0/StikWave-v1.9.0.apk",
-  "releaseNotes": "6 tipografías reales (Anton, Oswald, Bangers, Luckiest Guy, Lilita One y Caveat), 16 estilos variados aprobados (gradientes, Retro 3D, Glitch RGB, Troquelado, Sombra Larga, Doble Borde, Menta Pop y 6 pastillas) y selector independiente de color.",
+  "latestVersionCode": 26,
+  "latestVersionName": "1.9.1",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.1/StikWave-v1.9.1.apk",
+  "releaseNotes": "Nuevo aviso gráfico antes de descargar el complemento de IA de voz (~190 MB, gratis y solo la primera vez) y sincronización de subtítulos palabra por palabra con detección de silencios para ocultar subtítulos cuando el personaje calla.",
   "storeUrls": {
     "play": "",
     "samsung": "",
