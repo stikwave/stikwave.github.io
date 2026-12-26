@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 27,
-  "latestVersionName": "1.9.2",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.2/StikWave-v1.9.2.apk",
-  "releaseNotes": "Sincronización de subtítulos de precisión (estilo ffsubsync + ctc-forced-aligner): frases reales por pausas y puntuación (2–6 palabras), alineación automática de voz con detección adaptativa, absorción de ruidos/silencios y ajuste manual rápido (−0.1s / +0.1s).",
+  "latestVersionCode": 28,
+  "latestVersionName": "1.9.3",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.3/StikWave-v1.9.3.apk",
+  "releaseNotes": "Detección automática de videos musicales vs diálogo para subtítulos: idioma automático en canciones (inglés, español o mezcladas), filtros adaptados para voz cantada y conservación de versos sin que la pista instrumental los borre.",
   "storeUrls": {
     "play": "",
     "samsung": "",
