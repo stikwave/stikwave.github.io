@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 14,
-  "latestVersionName": "1.6.7",
-  "downloadUrl": "https://stikwave.github.io/StikWave-v1.6.7.apk",
-  "releaseNotes": "StikWave Pro conectado en vivo con Polar.sh ($2.99 USD pago único, código válido hasta en 2 celulares).",
+  "latestVersionCode": 15,
+  "latestVersionName": "1.6.8",
+  "downloadUrl": "https://stikwave.github.io/StikWave-v1.6.8.apk",
+  "releaseNotes": "Tarjeta de inicio arreglada (botón + Video / Foto completo), galería más limpia ocultando videos rotos/incompletos de Telegram y respaldo de miniaturas.",
   "storeUrls": {
     "play": "",
     "samsung": "",
