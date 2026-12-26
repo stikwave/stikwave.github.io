@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 28,
-  "latestVersionName": "1.9.3",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.3/StikWave-v1.9.3.apk",
-  "releaseNotes": "Detección automática de videos musicales vs diálogo para subtítulos: idioma automático en canciones (inglés, español o mezcladas), filtros adaptados para voz cantada y conservación de versos sin que la pista instrumental los borre.",
+  "latestVersionCode": 29,
+  "latestVersionName": "1.9.4",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.4/StikWave-v1.9.4.apk",
+  "releaseNotes": "Subtítulos Karaoke (máx. 3 palabras al tiempo) con cambio de color palabra por palabra en vista previa y sticker exportado, 10 tipografías favoritas (Anton, Bebas Neue, Poppins, Bungee, Lilita One, Luckiest Guy, Oswald, Barlow Condensed, Russo One y Fugaz One), estilo Negro Pro por defecto y vista previa de video totalmente fluida.",
   "storeUrls": {
     "play": "",
     "samsung": "",
