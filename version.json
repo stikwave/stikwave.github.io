@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 24,
-  "latestVersionName": "1.8.3",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.8.3/StikWave-v1.8.3.apk",
-  "releaseNotes": "Whisper Small (~190 MB gratis desde la misma app) para subtítulos mucho más precisos en español latino, normalización de audio, Mini-guía rápida ampliable con 8 funciones y 2 nuevas imágenes promocionales.",
+  "latestVersionCode": 25,
+  "latestVersionName": "1.9.0",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.0/StikWave-v1.9.0.apk",
+  "releaseNotes": "6 tipografías reales (Anton, Oswald, Bangers, Luckiest Guy, Lilita One y Caveat), 16 estilos variados aprobados (gradientes, Retro 3D, Glitch RGB, Troquelado, Sombra Larga, Doble Borde, Menta Pop y 6 pastillas) y selector independiente de color.",
   "storeUrls": {
     "play": "",
     "samsung": "",
