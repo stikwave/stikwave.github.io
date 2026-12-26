@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 17,
   "latestVersionName": "1.7.0",
-  "downloadUrl": "https://stikwave.github.io/StikWave-v1.7.0.apk",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.7.0/StikWave-v1.7.0.apk",
   "releaseNotes": "Nuevo grabador de pantalla integrado con botón flotante arrastrable (● Grabar / ■ Detener + segundero), audio interno (Android 10+), micrófono o sin audio, gratis hasta 60 s y carga automática en StikWave.",
   "storeUrls": {
     "play": "",
