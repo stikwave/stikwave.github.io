@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 18,
-  "latestVersionName": "1.7.1",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.7.1/StikWave-v1.7.1.apk",
-  "releaseNotes": "Corregido el video congelado al grabar pantalla (TikTok y otras apps): audio y video en hilos separados con marcas de tiempo sincronizadas desde 0.0 s.",
+  "latestVersionCode": 19,
+  "latestVersionName": "1.7.2",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.7.2/StikWave-v1.7.2.apk",
+  "releaseNotes": "Renombra paquetes de stickers (nombre y autor), ponle nombre/descripción y emoji a cada sticker guardado y corregido el bucle corto al mover Volumen o Compresor durante la reproducción.",
   "storeUrls": {
     "play": "",
     "samsung": "",
