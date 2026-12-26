@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 13,
-  "latestVersionName": "1.6.6",
+  "latestVersionCode": 14,
+  "latestVersionName": "1.6.7",
   "downloadUrl": "https://stikwave.github.io/StikWave-android.apk",
-  "releaseNotes": "Aviso de actualización más rápido (cada 15 min al abrir o volver a la app) y detección automática de tienda (Samsung, Xiaomi, OPPO, Uptodown, Aptoide, Play).",
+  "releaseNotes": "StikWave Pro conectado en vivo con Polar.sh ($2.99 USD pago único, código válido hasta en 2 celulares).",
   "storeUrls": {
     "play": "",
     "samsung": "",
