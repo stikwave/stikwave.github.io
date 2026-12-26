@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 26,
-  "latestVersionName": "1.9.1",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.1/StikWave-v1.9.1.apk",
-  "releaseNotes": "Nuevo aviso gráfico antes de descargar el complemento de IA de voz (~190 MB, gratis y solo la primera vez) y sincronización de subtítulos palabra por palabra con detección de silencios para ocultar subtítulos cuando el personaje calla.",
+  "latestVersionCode": 27,
+  "latestVersionName": "1.9.2",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.2/StikWave-v1.9.2.apk",
+  "releaseNotes": "Sincronización de subtítulos de precisión (estilo ffsubsync + ctc-forced-aligner): frases reales por pausas y puntuación (2–6 palabras), alineación automática de voz con detección adaptativa, absorción de ruidos/silencios y ajuste manual rápido (−0.1s / +0.1s).",
   "storeUrls": {
     "play": "",
     "samsung": "",
