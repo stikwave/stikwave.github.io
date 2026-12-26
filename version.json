@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 30,
-  "latestVersionName": "1.9.5",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.5/StikWave-v1.9.5.apk",
-  "releaseNotes": "El selector de archivos ahora recuerda permanentemente tu última carpeta, filtro y orden por separado para Videos/Fotos y para Audios, incluso si borras todo del editor o cierras la app.",
+  "latestVersionCode": 31,
+  "latestVersionName": "1.9.6",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.6/StikWave-v1.9.6.apk",
+  "releaseNotes": "Subtítulos automáticos y karaoke ahora permanecen sincronizados con exactitud aunque recortes, dividas, auto-dividas, desplaces ±0.1 s o cambies la velocidad del video. Además, guía y sitio actualizados con el nuevo pantallazo de 16 estilos reales, 10 tipografías y color independiente.",
   "storeUrls": {
     "play": "",
     "samsung": "",
