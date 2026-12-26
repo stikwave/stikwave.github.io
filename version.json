@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 19,
-  "latestVersionName": "1.7.2",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.7.2/StikWave-v1.7.2.apk",
-  "releaseNotes": "Renombra paquetes de stickers (nombre y autor), ponle nombre/descripción y emoji a cada sticker guardado y corregido el bucle corto al mover Volumen o Compresor durante la reproducción.",
+  "latestVersionCode": 20,
+  "latestVersionName": "1.7.3",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.7.3/StikWave-v1.7.3.apk",
+  "releaseNotes": "24 estilos compactos de texto meme con vista previa real (Neón, Gradientes, Retro 3D/Glitch y Pastillas), texto arrastrable y escalable directo con los dedos (sin mover el video) y pop-up del logo con mini-tutorial.",
   "storeUrls": {
     "play": "",
     "samsung": "",
