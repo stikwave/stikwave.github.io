@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 20,
-  "latestVersionName": "1.7.3",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.7.3/StikWave-v1.7.3.apk",
-  "releaseNotes": "24 estilos compactos de texto meme con vista previa real (Neón, Gradientes, Retro 3D/Glitch y Pastillas), texto arrastrable y escalable directo con los dedos (sin mover el video) y pop-up del logo con mini-tutorial.",
+  "latestVersionCode": 21,
+  "latestVersionName": "1.8.0",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.8.0/StikWave-v1.8.0.apk",
+  "releaseNotes": "Nuevos subtítulos automáticos offline con Whisper.cpp (Pro y prueba gratis): transcribe lo que se dice en el recorte descargando el modelo (~32 MB) una sola vez, listo para usar con los 24 estilos y gestos con dedos.",
   "storeUrls": {
     "play": "",
     "samsung": "",
