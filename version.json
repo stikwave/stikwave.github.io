@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 15,
-  "latestVersionName": "1.6.8",
-  "downloadUrl": "https://stikwave.github.io/StikWave-v1.6.8.apk",
-  "releaseNotes": "Tarjeta de inicio arreglada (botón + Video / Foto completo), galería más limpia ocultando videos rotos/incompletos de Telegram y respaldo de miniaturas.",
+  "latestVersionCode": 16,
+  "latestVersionName": "1.6.9",
+  "downloadUrl": "https://stikwave.github.io/StikWave-v1.6.9.apk",
+  "releaseNotes": "Precisión exacta al recortar con tijeras: aguja centrada al píxel, bordes proporcionales reales, vista previa en el fotograma exacto al soltar o pausar y cortes permitidos desde 0.1 s.",
   "storeUrls": {
     "play": "",
     "samsung": "",
