@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 22,
-  "latestVersionName": "1.8.1",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.8.1/StikWave-v1.8.1.apk",
-  "releaseNotes": "Subtítulos automáticos sincronizados por frase/tiempo (bloques de 2–4 palabras, sin duplicar texto estático), botón renombrado a «Auto subtítulos» y chip rápido para quitarlos.",
+  "latestVersionCode": 23,
+  "latestVersionName": "1.8.2",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.8.2/StikWave-v1.8.2.apk",
+  "releaseNotes": "Auto subtítulos ahora transcribe el recorte completo (hasta 60 s), ajusta los tiempos según la velocidad y re-sincroniza automáticamente ambas mitades al dividir o recortar el video.",
   "storeUrls": {
     "play": "",
     "samsung": "",
