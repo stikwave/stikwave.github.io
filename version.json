@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 23,
-  "latestVersionName": "1.8.2",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.8.2/StikWave-v1.8.2.apk",
-  "releaseNotes": "Auto subtítulos ahora transcribe el recorte completo (hasta 60 s), ajusta los tiempos según la velocidad y re-sincroniza automáticamente ambas mitades al dividir o recortar el video.",
+  "latestVersionCode": 24,
+  "latestVersionName": "1.8.3",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.8.3/StikWave-v1.8.3.apk",
+  "releaseNotes": "Whisper Small (~190 MB gratis desde la misma app) para subtítulos mucho más precisos en español latino, normalización de audio, Mini-guía rápida ampliable con 8 funciones y 2 nuevas imágenes promocionales.",
   "storeUrls": {
     "play": "",
     "samsung": "",
