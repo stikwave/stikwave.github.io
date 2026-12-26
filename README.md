@@ -3,7 +3,7 @@
 Sitio web oficial de descarga de **StikWave** (stickers con sonido para WhatsApp en Android):
 
 - **Página de descarga oficial:** https://stikwave.github.io/
-- **Descarga directa (siempre la última versión):** https://stikwave.github.io/StikWave-android.apk
+- **Descarga directa (siempre la última versión):** https://stikwave.github.io/StikWave-v1.6.7.apk
 - **Política de privacidad:** https://stikwave.github.io/privacy-policy.html
 - **Reglas remotas Gratis / Pro:** https://stikwave.github.io/config.json
 - **Verificación AdMob:** https://stikwave.github.io/app-ads.txt
