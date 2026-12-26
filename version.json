@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 16,
-  "latestVersionName": "1.6.9",
-  "downloadUrl": "https://stikwave.github.io/StikWave-v1.6.9.apk",
-  "releaseNotes": "Precisión exacta al recortar con tijeras: aguja centrada al píxel, bordes proporcionales reales, vista previa en el fotograma exacto al soltar o pausar y cortes permitidos desde 0.1 s.",
+  "latestVersionCode": 17,
+  "latestVersionName": "1.7.0",
+  "downloadUrl": "https://stikwave.github.io/StikWave-v1.7.0.apk",
+  "releaseNotes": "Nuevo grabador de pantalla integrado con botón flotante arrastrable (● Grabar / ■ Detener + segundero), audio interno (Android 10+), micrófono o sin audio, gratis hasta 60 s y carga automática en StikWave.",
   "storeUrls": {
     "play": "",
     "samsung": "",
