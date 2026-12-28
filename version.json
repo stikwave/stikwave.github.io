@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 32,
-  "latestVersionName": "1.9.7",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.7/StikWave-v1.9.7.apk",
-  "releaseNotes": "Nuevo actualizador interno de 1 toque para instalaciones directas: descarga automática en segundo plano (Wi-Fi o datos), verificación de firma oficial SHA-256 e instalación directa sin salir de StikWave.",
+  "latestVersionCode": 33,
+  "latestVersionName": "1.9.8",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.8/StikWave-v1.9.8.apk",
+  "releaseNotes": "Nuevo pop-up para compartir y recomendar StikWave por WhatsApp o redes sociales (Gratis y prueba Pro de 3 días), con enlace directo a la app y al canal oficial de WhatsApp.",
   "storeUrls": {
     "play": "",
     "samsung": "",

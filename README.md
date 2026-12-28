@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://stikwave.github.io/"><strong>🌐 Página Oficial</strong></a> •
-    <a href="https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.7/StikWave-v1.9.7.apk"><strong>⬇️ Descargar v1.9.7 (APK)</strong></a> •
+    <a href="https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.8/StikWave-v1.9.8.apk"><strong>⬇️ Descargar v1.9.8 (APK)</strong></a> •
     <a href="https://whatsapp.com/channel/0029VbDytbICMY0EV6dadq3n"><strong>💬 Canal Oficial de WhatsApp</strong></a>
   </p>
 </div>
@@ -48,7 +48,7 @@
 ## Enlaces oficiales
 
 - **Sitio web:** https://stikwave.github.io/
-- **Última versión (v1.9.7):** https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.7/StikWave-v1.9.7.apk
+- **Última versión (v1.9.8):** https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.8/StikWave-v1.9.8.apk
 - **Todos los lanzamientos:** https://github.com/stikwave/stikwave.github.io/releases
 - **Política de privacidad:** https://stikwave.github.io/privacy-policy.html
 - **Reglas remotas Gratis / Pro:** https://stikwave.github.io/config.json
