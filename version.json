@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 34,
-  "latestVersionName": "1.9.9",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.9/StikWave-v1.9.9.apk",
-  "releaseNotes": "Reproducción continua entre recortes (#1 → #2 → #3 → #1), imán suave (snap) con vibración en la aguja, botones de zoom más grandes + pellizco continuo y scroll horizontal sin barra, encabezado compacto (X Clips · tiempo total) y tiempo local dentro de cada recorte, además de selección múltiple (mantener presionado) para unir varios clips en un solo sticker con líneas divisorias internas.",
+  "latestVersionCode": 35,
+  "latestVersionName": "1.9.10",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.10/StikWave-v1.9.10.apk",
+  "releaseNotes": "Onda real de audio y voz arrastrable con el dedo directo en la línea de tiempo (Archivo Ámbar, Voz Verde y Mudo plano) + selector de modelo Whisper offline (Rápido Small ~190 MB o Alta precisión Large v3 Turbo ~547 MB, 0 APIs).",
   "storeUrls": {
     "play": "",
     "samsung": "",
