@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 35,
-  "latestVersionName": "1.9.10",
-  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.10/StikWave-v1.9.10.apk",
-  "releaseNotes": "Onda real de audio y voz arrastrable con el dedo directo en la línea de tiempo (Archivo Ámbar, Voz Verde y Mudo plano) + selector de modelo Whisper offline (Rápido Small ~190 MB o Alta precisión Large v3 Turbo ~547 MB, 0 APIs).",
+  "latestVersionCode": 36,
+  "latestVersionName": "1.9.11",
+  "downloadUrl": "https://github.com/stikwave/stikwave.github.io/releases/download/v1.9.11/StikWave-v1.9.11.apk",
+  "releaseNotes": "Pistas independientes de Video y Audio (recorta, divide, arrastra o silencia solo el audio sin tocar el video), reproducción completa de clips largos sin bucle de 15 s, sugerencia inteligente para mejorar Whisper Small a Large v3 Turbo y subtítulos sincronizados al saltar con el dedo.",
   "storeUrls": {
     "play": "",
     "samsung": "",
